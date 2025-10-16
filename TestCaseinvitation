@@ -1,0 +1,41 @@
+*Test Case 1: Invitation Creation and Preview
+
+1.Open the website https://invu.ge
+2.Click the "Login" link from the homepage
+3.Enter Email: "datasaginadze@yahoo.com"
+4.Enter Password: "123456"
+5.Click the "Submit" button to log in
+6.Wait until the "Templates" section appears and click it
+7.Select any available Invitation Template from the displayed list
+8.Enter Event Title: "Adam & Eve"  
+9.Enter Event Date: "14.12.2026"
+10.Scroll down to the bottom of the page
+11.Click the "Create Invitation" button
+10.Validate that the invitation preview page loads successfully
+
+
+*Test Case 2: Invitation Creation Without Required Fields
+
+1.Open the website https://invu.ge
+2.Click the "Login" link from the homepage
+3.Enter Email: "datasaginadze@yahoo.com"
+4.Enter Password: "123456"
+5.Click the "Submit" button to log in
+6.Wait until the "Templates" section appears and click it
+7.Select any available Invitation Template from the displayed list
+8.Enter Event Title: "Jack & Jones"
+10.Scroll down to the bottom of the page
+11.Try to click the "Create Invitation" button
+
+*Test Case 3: Invitation Creation Without Event Date
+
+1.Open the website https://invu.ge
+2.Click the "Login" link from the homepage
+3.Enter Email: "datasaginadze@yahoo.com"
+4.Enter Password: "123456"
+5.Click the "Submit" button to log in
+6.Wait until the "Templates" section appears and click it
+7.Select any available Invitation Template from the displayed list
+8.Enter Event Date: "14.12.2026"
+10.Scroll down to the bottom of the page
+11.Try to click the "Create Invitation" button

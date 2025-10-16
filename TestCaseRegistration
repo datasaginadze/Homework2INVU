@@ -1,0 +1,32 @@
+*Test Case 1: Successful Registration
+
+1. Open website invu.ge
+2. Click "Sign Up"
+3. Enter First Name "Data"
+4. Enter Last Name "Saginadze"
+5. Enter Email Address "datasaginadze12@gmail.com"
+6. Enter Password "testpassword"
+7. Enter Confirm Password "testpassword"
+8. Click "Create Account"
+9. Validate that a confirmation message appears
+
+
+*Test Case 2: Registration with Empty Fields
+
+1. Open website invu.ge
+2. Click "Sign Up"
+3. Click "Create Account"
+Validate error messages like " Please fill out this field " for each required field
+
+
+*Test Case 3: Registration with Invalid Email Format
+ 
+1. Open website invu.ge
+2. Click "Sign Up"
+3. Enter First Name "Data"
+4. Enter Last Name "Saginadze"
+5. Enter Email Address "datasaginadze12gmail.com"
+6. Enter Password "testpassword"
+7. Enter Confirm Password "testpassword"
+8. Click "Create Account"
+9. Validate error message "Invalid email address."
